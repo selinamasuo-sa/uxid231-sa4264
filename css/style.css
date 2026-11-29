@@ -523,9 +523,9 @@ Reviewed and adapted to match my Figma design and course scope. */
 }
 
 .contact-card {
-    border-radius: var(--border-radius-medium);
+    border-radius: var(--border-radius-large);
     margin-bottom: var(--space-normal);
-    padding: var(--space-slim) var(--space-normal);
+    position: relative;
 }
 
 .contact-card h2,
@@ -542,12 +542,30 @@ Reviewed and adapted to match my Figma design and course scope. */
     font-family: var(--font-stack-body);
     font-size: var(--font-size-title-medium);
     font-weight: var(--font-weight-base);
+    margin: 0;
 }
 
 .contact-card-link {
     font-family: var(--font-stack-system);
     font-size: var(--font-size-body-medium);
     font-weight: var(--font-weight-heavy);
+    display: block;
+    padding: var(--space-normal) var(--space-loose);
+    position: relative;
+    text-decoration: none;
+}
+
+.contact-card-value {
+    display: block;
+    margin: var(--space-tight) 0 0;
+}
+
+.contact-card-arrow {
+    font-size: var(--font-size-title-large);
+    position: absolute;
+    right: var(--space-normal);
+    top: 50%;
+    transform: translateY(-50%);
 }
 
 .project-hero {
