@@ -96,7 +96,7 @@
     --border-radius-large: 1rem;
     --border-radius-thick: 2rem;
 
-    --menu-bar-width: 2.25rem;
+    --menu-icon-size: 3.5rem;
 }
 
 main {
@@ -295,6 +295,8 @@ figcaption {
     border-radius: var(--border-radius-medium);
     outline: var(--border-radius-thin) solid var(--bright-gold);
     outline-offset: var(--space-tight);
+    position: relative;
+    z-index: 11;
 }
 
 .primary-nav {
@@ -343,10 +345,13 @@ figcaption {
 
 .menu-toggle {
     cursor: pointer;
+    height: var(--menu-icon-size);
+    width: var(--menu-icon-size);
     list-style: none;
     position: absolute;
-    right: var(--space-normal);
-    top: var(--space-wide);
+    right: var(--space-slim);
+    top: 50%;
+    transform: translateY(-50%);
 }
 
 .menu-toggle::-webkit-details-marker {
@@ -354,30 +359,27 @@ figcaption {
 }
 
 .menu-toggle:focus-visible {
-    outline: none;
+    border-radius: var(--border-radius-small);
+    outline: var(--border-radius-thin) solid var(--bright-gold);
+    outline-offset: var(--space-tight);
 }
 
-.menu-toggle:focus-visible .menu-bar {
-    background-color: var(--bright-gold);
-}
-
-.menu-bar {
-    background-color: var(--zonai-ivory);
-    border-radius: var(--border-radius-thin);
+.menu-toggle img {
     display: block;
-    height: 0.25rem;
-    margin-bottom: var(--space-slim);
-    width: var(--menu-bar-width);
+    height: auto;
+    width: 100%;
 }
 
-.menu-bar:nth-child(2) {
-    margin-inline: auto;
-    width: 1.5rem;
+.menu-toggle .menu-icon-close {
+    display: none;
 }
 
-.nav-dropdown[open] .menu-bar:last-child {
-    margin-inline: auto;
-    width: 0.75rem;
+.nav-dropdown[open] .menu-icon-open {
+    display: none;
+}
+
+.nav-dropdown[open] .menu-icon-close {
+    display: block;
 }
 
 .current {
