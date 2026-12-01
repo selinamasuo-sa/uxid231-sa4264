@@ -201,6 +201,16 @@ img {
     margin-top: var(--space-slim);
 }
 
+.gallery-item a {
+    display: inline-block;
+}
+
+.gallery-item a:focus-visible {
+    border-radius: var(--border-radius-thin);
+    outline: var(--space-tight) dashed var(--bright-gold);
+    outline-offset: var(--space-slim);
+}
+
 nav,
 footer {
     background-color: var(--black);
@@ -410,13 +420,14 @@ figcaption {
 .project-gold-button {
     background-color: var(--dim-gold);
     color: var(--black);
+    display: inline-block;
     font-family: var(--font-stack-system);
     font-size: var(--font-size-body-medium);
     font-weight: var(--font-weight-semibold);
     font-family: var(--font-stack-system);
     letter-spacing: var(--letter-spacing-wide);
     border-radius: var(--border-radius-large);
-    padding: var(--space-normal) calc(var(--space-loose) * .75);
+    padding: var(--space-normal) var(--space-wide);
     text-decoration: none;
 }
 
