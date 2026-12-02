@@ -196,6 +196,10 @@ img {
     height: auto;
 }
 
+/* AI: prompts asking how to improve gallery image sizing,
+   remove default figure margins, and add image shadows using
+   existing design tokens — ChatGPT.
+   Reviewed and adapted to match my Figma design. */
 .gallery-item {
     margin: 0 0 var(--space-wide);
     text-align: center;
@@ -299,6 +303,10 @@ figcaption {
 }
 
 /* Primary Navigation */
+
+/* AI: prompt asking how to prevent the dropdown menu from
+   overlapping the logo's keyboard focus outline — ChatGPT.
+   Adapted using relative positioning and z-index. */
 .logo-link:focus-visible {
     border-radius: var(--border-radius-medium);
     outline: var(--border-radius-thin) solid var(--bright-gold);
@@ -318,6 +326,7 @@ figcaption {
     top: 0;
     z-index: 50;
 }
+
 .nav-dropdown .nav-links {
     background-color: var(--black);
     padding: var(--space-normal) 0;
@@ -349,6 +358,10 @@ figcaption {
     text-decoration: none;
 }
 
+/* AI: prompts asking how to replace CSS-based hamburger bars
+   with custom SVG icons and switch between open and closed
+   menu states using CSS attribute selectors — ChatGPT.
+   SVG assets were independently created by me in Figma. */
 .menu-toggle {
     cursor: pointer;
     height: var(--menu-icon-size);
@@ -421,6 +434,9 @@ figcaption {
     margin-top: var(--space-loose);
 }
 
+/* AI: prompt asking how to consistently center portfolio
+   collection and project section headings using grouped
+   selectors and child combinators — ChatGPT. */
 .home,
 .portfolio-collection-title,
 .project-page section > h2 {
@@ -579,6 +595,9 @@ Reviewed and adapted to match my Figma design and course scope. */
     margin: var(--space-tight) 0 0;
 }
 
+/* AI: prompt asking how to position decorative contact-card
+   arrows using absolute positioning and vertical centering
+   — ChatGPT. Adapted using my existing design tokens. */
 .contact-card-arrow {
     font-size: var(--font-size-title-large);
     position: absolute;
@@ -676,7 +695,9 @@ fade out effect seen in my Figma design — ChatGPT (GPT-5.6), 2026-11-19.
     font-weight: var(--font-weight-medium);
 }
 
-/* AI: prompt asking how to position project detail values to be inline with the labels while being right aligned and maintaining the label's left alignment — ChatGPT (GPT-5.6), 2026-11-19.
+/* AI: prompts asking how to right-align project detail values
+   and constrain their maximum width to improve mobile visual
+   rhythm — ChatGPT (GPT-5.6), 2026-11-19; later refinements.
    Reviewed and adapted to match my Figma design and course scope. */
 .project-detail-value {
     font-family: var(--font-stack-system);
@@ -769,6 +790,11 @@ fade out effect seen in my Figma design — ChatGPT (GPT-5.6), 2026-11-19.
 }
 
 /* Video and Portrait Image Styles */
+
+/* AI: prompts asking how to constrain portrait images and
+   vertical videos relative to the viewport while preserving
+   their aspect ratios — ChatGPT.
+   Reviewed and adapted for my mobile-first layout. */
 .project-video {
     border: var(--border-radius-small) solid var(--brand);
     border-radius: var(--border-radius-large);
