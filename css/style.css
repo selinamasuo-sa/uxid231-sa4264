@@ -557,7 +557,7 @@ Reviewed and adapted to match my Figma design and course scope. */
 
 .contact-card a:hover,
 .contact-card a:focus-visible {
-    color: var(--dim-gold);
+    color: var(--charcoal);
 }
 
 .contact-card-title {
@@ -641,7 +641,7 @@ fade out effect seen in my Figma design — ChatGPT (GPT-5.6), 2026-11-19.
 
 .project-details a:hover,
 .project-details a:focus-visible {
-    color: var(--dim-gold);
+    color: var(--black);
     text-decoration: underline;
 }
 
