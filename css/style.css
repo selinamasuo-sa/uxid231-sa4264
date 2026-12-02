@@ -136,6 +136,7 @@ p a:focus-visible {
 h1,
 h2 {
     letter-spacing: var(--letter-spacing-tight);
+    text-wrap: balance;
 }
 
 h1 {
@@ -199,6 +200,10 @@ img {
     font-size: var(--font-size-body-small);
     font-style: italic;
     margin-top: var(--space-slim);
+}
+
+.gallery-item img {
+    box-shadow: 0 var(--space-tight) var(--space-slim) var(--black-translucent);
 }
 
 .gallery-item a {
@@ -414,6 +419,17 @@ figcaption {
     margin-top: var(--space-loose);
 }
 
+.home,
+.portfolio-collection-title,
+.project-page section > h2 {
+    text-align: center;
+}
+
+
+.portfolio-collection-title {
+    margin-bottom: var(--space-wide);
+}
+
 .project-button-wrapper {
     margin: var(--space-loose) 0;
     text-align: center;
@@ -517,6 +533,7 @@ Reviewed and adapted to match my Figma design and course scope. */
 .project-card-title {
     font-family: var(--font-stack-body);
     font-weight: var(--font-weight-medium);
+    line-height: 1.0;
 }
 
 .project-card-category,
