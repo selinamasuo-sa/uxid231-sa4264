@@ -36,15 +36,20 @@ Ocarina of Time and Breath of the Wild, and my favorite thing to bake is brownie
 videos, and other graphic design work for my friends, family, personal projects, and both high school and
 college organizations.
 
-## Topic
-This project focuses on creating a portfolio website that is responsive and mobile-friendly. It will
-showcase my works from various projects, such as web development, graphic and poster design, video
-editing, and other projects from my major-specific endeavors in computer science and computer engineering.
-I aim for the site to have a modern Zelda-themed vibe (i.e. Breath of the Wild, Tears of the Kingdom,
-Ocarina of Time on Nintendo Switch 2). I will be using [The Legend of Zelda series Nintendo page](https://www.nintendo.com/us/explore/characters/zelda/)
-as loose reference for the aesthetic and design of the site. I plan to include content from [my Wix portfolio](https://selinamasuo.wixsite.com/media)
-as well as other designs and projects I have worked on since then (since I have not updated that site
-as frequently as I would have liked to).
+## Project: A New World
+A New World is my mobile-first personal portfolio website, developed for UXID 231 (Web Authoring I) at Drexel University during the Fall 2026 term. The website showcases my work in programming, robotics, engineering documentation, graphic design, photography, and video editing. It is intended for prospective employers, recruiters, peers, and others interested in my technical and creative work.
+
+The visual identity draws inspiration from *The Legend of Zelda* series, particularly *Breath of the Wild*, *Tears of the Kingdom*, and *Ocarina of Time*. The website consists of 11 interconnected pages and was developed using vanilla HTML5 and CSS3.
+
+## Live Website
+[https://uxid231-sa4264.vercel.app/](https://uxid231-sa4264.vercel.app/)
+
+## Running Locally
+
+1. Clone or download this repository.
+2. Open `index.html` in a web browser.
+
+No additional dependencies or build processes are required, however an internet connection is required to access externally hosted project resources (e.g., social media links, Canva presentations).
 
 ## AI Use
 This project will likely use AI tools (such as ChatGPT Edu and Claude) to assist in generating code
@@ -64,6 +69,10 @@ AI content will be properly listed below and are in the respective files they we
 
 - **ChatGPT (GPT-5.6)** ~ used to assist in creating a focus-visible marquee effect for project cards, contact cards, and project buttons. I reviewed and adapted the suggestions to match my Figma scaffold.
 
-No AI was used for written portfolio content, visual design, project selection, implementation decisions, Figma mockups, color palette decisions, or the selection and categorization of my engineering and graphic design assets.
+- **ChatGPT (GPT-6.2)** ~ assisted with refining the navigation menu using custom SVG icons, CSS attribute selectors, keyboard-focus indicators, and stacking order. I created the SVG assets in Figma and adapted the implementation to my existing navigation structure.
 
-All of those decisions are my own unless otherwise identified in the source files. 
+- **ChatGPT (GPT-6.2)** ~ assisted with final code review, identifying redundant CSS declarations, explaining selector specificity, reviewing HTML and CSS validation results, and evaluating color contrast and keyboard accessibility.
+
+- **ChatGPT (GPT-6.2)** ~ provided feedback on mobile layouts, content organization, and final project documentation.
+
+AI was used as a development assistant, learning resource, and source of design and implementation feedback. I reviewed, adapted, and tested the suggestions incorporated into the website. The original portfolio concept, Figma designs, personal branding, project selection, and creative work are my own or collaborative work with appropriate attribution.
