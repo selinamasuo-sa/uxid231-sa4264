@@ -62,6 +62,8 @@
     --foreground: var(--white);
     --background-card: var(--zonai-ivory);
     --brand: var(--zonai-green-bright);
+    --link: var(--zonai-ivory);
+    --link-hover: var(--brand);
 
     --font-size-body-small: 0.875rem;
     --font-size-body-medium: 1rem;
@@ -175,7 +177,7 @@ section {
 }
 
 a {
-    color: var(--zonai-ivory);
+    color: var(--link);
 }
 
 /* AI: prompt asking how to style hover and focus effects for links using my
@@ -183,7 +185,7 @@ a {
    Reviewed and adapted to match my Figma design and course scope. */
 a:hover,
 a:focus-visible {
-    color: var(--brand);
+    color: var(--link-hover);
 }
 
 article a {
@@ -457,7 +459,7 @@ figcaption {
     text-align: center;
 }
 
-.project-gold-button {
+.project-action-link {
     background-color: var(--dim-gold);
     color: var(--black);
     display: inline-block;
@@ -501,7 +503,7 @@ in The Legend of Zelda: Ocarina of Time using my existing tokens — ChatGPT (GP
 Reviewed and adapted to match my Figma design and course scope. */
 .project-card a:focus-visible,
 .contact-card a:focus-visible,
-.project-gold-button:focus-visible {
+.project-action-link:focus-visible {
     border-radius: var(--border-radius-large);
     outline: var(--space-tight) dashed var(--bright-gold);
     outline-offset: var(--space-slim);
@@ -555,8 +557,8 @@ Reviewed and adapted to match my Figma design and course scope. */
 /* AI: prompt asking how to style hover and focus effects for cards/links using my
    existing Week 5 color tokens — ChatGPT (GPT-5.6), 2026-10-29.
    Reviewed and adapted to match my Figma design and course scope. */
-.project-gold-button:hover,
-.project-gold-button:focus-visible {
+.project-action-link:hover,
+.project-action-link:focus-visible {
     background-color: var(--bright-gold);
     color: var(--black);
 }
