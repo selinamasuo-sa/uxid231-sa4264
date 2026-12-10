@@ -1,6 +1,21 @@
-# Selinam Asuo
+# A New World ~ Selinam Asuo
 
-## About
+## Project Overview
+A New World is my mobile-first personal portfolio website, developed for UXID 231 (Web Authoring I) at Drexel University during the Fall 2026 term. The website showcases my work in programming, robotics, engineering documentation, graphic design, photography, and video editing. It is intended for prospective employers, recruiters, peers, and others interested in my technical and creative work.
+
+The visual identity draws inspiration from *The Legend of Zelda* series, particularly *Breath of the Wild*, *Tears of the Kingdom*, and *Ocarina of Time*. The website consists of 11 interconnected pages and was developed using vanilla HTML5 and CSS3.
+
+## Live Website
+[https://uxid231-sa4264.vercel.app/](https://uxid231-sa4264.vercel.app/)
+
+## Running Locally
+
+1. Clone or download this repository.
+2. Open `index.html` in a web browser.
+
+No additional dependencies or build processes are required, however an internet connection is required to access externally hosted project resources (e.g., social media links, Canva presentations).
+
+## About Me
 I am Selinam Asuo, a Drexel student majoring in Computer Engineering and minoring in User Experience and
 Interaction Design (UXID). I am currently in my second year and have an interest in graphic design, web
 development, and user experience design, alongside my major's interests in creating and maintaining computer
@@ -36,23 +51,8 @@ Ocarina of Time and Breath of the Wild, and my favorite thing to bake is brownie
 videos, and other graphic design work for my friends, family, personal projects, and both high school and
 college organizations.
 
-## Project: A New World
-A New World is my mobile-first personal portfolio website, developed for UXID 231 (Web Authoring I) at Drexel University during the Fall 2026 term. The website showcases my work in programming, robotics, engineering documentation, graphic design, photography, and video editing. It is intended for prospective employers, recruiters, peers, and others interested in my technical and creative work.
-
-The visual identity draws inspiration from *The Legend of Zelda* series, particularly *Breath of the Wild*, *Tears of the Kingdom*, and *Ocarina of Time*. The website consists of 11 interconnected pages and was developed using vanilla HTML5 and CSS3.
-
-## Live Website
-[https://uxid231-sa4264.vercel.app/](https://uxid231-sa4264.vercel.app/)
-
-## Running Locally
-
-1. Clone or download this repository.
-2. Open `index.html` in a web browser.
-
-No additional dependencies or build processes are required, however an internet connection is required to access externally hosted project resources (e.g., social media links, Canva presentations).
-
 ## AI Use
-This project will likely use AI tools (such as ChatGPT Edu and Claude) to assist in generating code
+This project uses AI tools (such as ChatGPT Edu and Claude) to assist in generating code
 snippets for page formatting, CSS styling, and other design elements. All images, videos, and other media
 will be created by me, or co-created with other people with proper attributions given. All references to
 AI content will be properly listed below and are in the respective files they were used as comments.
